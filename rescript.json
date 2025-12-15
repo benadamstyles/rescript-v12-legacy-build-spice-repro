@@ -1,0 +1,11 @@
+{
+  "name": "repro",
+  "sources": [
+    {
+      "dir": "src",
+      "subdirs": true
+    }
+  ],
+  "dependencies": ["@greenlabs/ppx-spice"],
+  "ppx-flags": ["@greenlabs/ppx-spice/ppx"]
+}
